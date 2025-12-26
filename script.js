@@ -12,7 +12,7 @@ const timerLapBtn = document.getElementById('timer-lap');
 const timerResetBtn = document.getElementById('timer-reset');
 const timerLapsList = document.getElementById('timer-laps-list');
 
-// Converts milliseconds to formatted time string in HH:MM:SS:MS format
+// CONVERT lang yung time sa hours, mins, seconds, milliseconds
 function formatTime(milliseconds) {
     const totalSeconds = Math.floor(milliseconds / 1000);
     const hours = Math.floor(totalSeconds / 3600);
@@ -28,14 +28,14 @@ function formatTime(milliseconds) {
     return `${formattedHours}:${formattedMinutes}:${formattedSeconds}:${formattedMs}`;
 }
 
-// Updates the stopwatch display with current elapsed time
+// dito yung pag update ng display realtime para mag iba iba yung time parang umaaandar
 function updateDisplay() {
     const currentTime = Date.now();
     const elapsed = timerElapsedTime + (currentTime - timerStartTime);
     timerDisplay.textContent = formatTime(elapsed);
 }
 
-// Starts the stopwatch timer and begins counting elapsed time
+// dito namn yung function para mag start ung stopwatch pag clinick start
 function startTimer() {
     if (timerIsRunning) {
         return;
@@ -57,7 +57,7 @@ function startTimer() {
     }, 300);
 }
 
-// Stops the stopwatch timer and preserves the elapsed time
+// dito namn yung sa pag click ng stop button mag sstop yung stopwatch
 function stopTimer() {
     if (!timerIsRunning) {
         return;
@@ -78,7 +78,7 @@ function stopTimer() {
     }, 300);
 }
 
-// Records a lap time while the stopwatch continues running
+// dito namn yung pag clinick yung lap button mag rererecord or masesave yung lap
 function recordLap() {
     if (!timerIsRunning) {
         return;
@@ -106,7 +106,7 @@ function recordLap() {
     }, 300);
 }
 
-// Displays all recorded laps in the lap list
+// after marecord dito namn mag didisplay yung lap sa website para makita
 function displayLaps() {
     timerLapsList.innerHTML = '';
     
@@ -133,7 +133,7 @@ function displayLaps() {
     }
 }
 
-// Resets the stopwatch to zero and clears all timer values
+// dito namn is yung reset pag clinick yung reset marereset stopwatch babalik lahat sa 0
 function resetTimer() {
     timerResetBtn.classList.add('loading');
     timerResetBtn.disabled = true;
