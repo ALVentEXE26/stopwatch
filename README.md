@@ -1,10 +1,6 @@
-# Timer Pro - Professional Stopwatch Application
+Stopwatch Application
 
-A high-performance stopwatch application with lap recording capabilities. Features a vibrant red-pink gradient design with glassmorphism effects and smooth animations for an exceptional user experience.
-
-## 📋 Overview
-
-Timer Pro is a precision stopwatch tool that tracks time with millisecond accuracy. Perfect for timing activities, workouts, sports events, or any task requiring precise time measurement.
+A stopwatch application with lap recording capabilities. Features a vibrant red-pink gradient design with glassmorphism effects and smooth animations for an exceptional user experience.
 
 ## 🎯 Getting Started
 
@@ -70,111 +66,7 @@ Time is displayed in **HH:MM:SS:MS** format:
 3. All recorded laps are cleared
 4. Timer ready for new session
 
-## 🎨 Visual Design
+## Screenshot
+<img width="1679" height="891" alt="image" src="https://github.com/user-attachments/assets/ad9f91ba-4596-42fc-bc22-d0bad1f87b5f" />
 
-### Color Scheme
-- **Background**: Red-pink gradient (ff6b6b → ee5a6f → c44569)
-- **Buttons**: Distinct gradient colors for each function
-- **Display**: Large monospace font with shadow effects
-- **Laps**: Soft pink gradient backgrounds
 
-### Design Elements
-- Glassmorphism effects with backdrop blur
-- Smooth button hover animations
-- Professional typography
-- Responsive card-based layout
-
-## ⚙️ Technical Specifications
-
-### Update Frequency
-The display updates every **10 milliseconds** for smooth, accurate time tracking.
-
-### Time Calculation
-- Uses `Date.now()` for precise timestamp tracking
-- Calculates elapsed time by tracking start time and intervals
-- Handles pause/resume by accumulating elapsed time
-
-### Button States
-- **Start**: Disabled when running, enabled when stopped
-- **Stop**: Enabled when running, disabled when stopped
-- **Lap**: Enabled only when timer is running
-- **Reset**: Always available
-
-### Lap Time Logic
-- First lap = time from start to first lap press
-- Subsequent laps = time between consecutive lap presses
-- Total elapsed time tracked separately from lap times
-
-## 📱 Responsive Design
-
-### Mobile Devices (≤480px)
-- Full-width buttons in vertical stack
-- Smaller display font size
-- Optimized spacing for touch interaction
-
-### Tablets (≤768px)
-- Medium-sized buttons and display
-- Horizontal button layout
-- Comfortable viewing experience
-
-### Desktop (≥768px)
-- Large, prominent display
-- Spacious button layout
-- Maximum readability
-
-## 🔄 Loading States
-
-All buttons feature loading animations:
-- **Duration**: 300ms per action
-- **Purpose**: Prevent double-clicks and provide feedback
-- **Visual**: Text replaced with "Loading..." during processing
-
-## 💻 Browser Support
-
-Compatible with all modern browsers:
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Opera (latest)
-
-Requires ES6 JavaScript support.
-
-## 🏗️ Code Structure
-
-### Main Variables
-- `timerInterval` - Stores setInterval reference
-- `timerStartTime` - Timestamp when timer started
-- `timerElapsedTime` - Accumulated elapsed time
-- `timerIsRunning` - Boolean state flag
-- `timerLaps` - Array of lap records
-- `timerLastLapTime` - Last lap timestamp
-
-### Key Functions
-- `formatTime()` - Converts milliseconds to HH:MM:SS:MS
-- `updateDisplay()` - Updates timer display every 10ms
-- `startTimer()` - Initiates timer counting
-- `stopTimer()` - Pauses timer and saves state
-- `recordLap()` - Captures current lap time
-- `resetTimer()` - Clears all timer data
-- `displayLaps()` - Renders lap list in UI
-
-## 🎯 Use Cases
-
-Perfect for:
-- **Fitness Training** - Track workout intervals
-- **Sports Timing** - Measure race times
-- **Cooking** - Time recipes precisely
-- **Productivity** - Time management tasks
-- **Experiments** - Scientific timing needs
-- **Gaming** - Speedrun timing
-
-## 🚀 Performance
-
-- Lightweight: Pure JavaScript, no dependencies
-- Fast: 10ms update interval for smooth display
-- Efficient: Minimal DOM manipulation
-- Smooth: CSS animations for fluid interactions
-
----
-
-**Timer Pro** - Precision timing made simple and beautiful! ⏱️
