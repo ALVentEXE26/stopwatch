@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="timer-container">
+        <div class="timer-wrapper">
+            <div class="timer-header">
+                <h1 class="timer-title">Stopwatch</h1>
+            </div>
+            
+            <div class="timer-display-container">
+                <div class="timer-display" id="timer-display">00:00:00:00</div>
+            </div>
+            
+            <div class="timer-controls">
+                <button class="timer-btn timer-btn-start" id="timer-start" type="button">
+                    <span class="timer-btn-text">Start</span>
+                    <span class="timer-btn-loader">Loading...</span>
+                </button>
+                <button class="timer-btn timer-btn-stop" id="timer-stop" type="button" disabled>
+                    <span class="timer-btn-text">Stop</span>
+                    <span class="timer-btn-loader">Loading...</span>
+                </button>
+                <button class="timer-btn timer-btn-lap" id="timer-lap" type="button" disabled>
+                    <span class="timer-btn-text">Lap</span>
+                    <span class="timer-btn-loader">Loading...</span>
+                </button>
+                <button class="timer-btn timer-btn-reset" id="timer-reset" type="button">
+                    <span class="timer-btn-text">Reset</span>
+                    <span class="timer-btn-loader">Loading...</span>
+                </button>
+            </div>
+            
+            <div class="timer-laps-container" id="timer-laps-container">
+                <div class="timer-laps-list" id="timer-laps-list"></div>
+            </div>
+        </div>
+        
+       
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
